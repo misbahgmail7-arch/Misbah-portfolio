@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Misbah — Artist Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="site-header">
+    <a class="brand" href="#home">Misbah<span>.Art</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#work">WORK</a>
+      <a href="#about">THE ARTIST</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <a class="header-cta" href="#contact">LET'S TALK <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="red-dot"></span> INDEPENDENT DIGITAL ARTIST - 2026</p>
+        <h1>MADE OF<br><span class="outline">INK.</span> BUILT<br>TO <span class="red">CREATE.</span></h1>
+        <p class="intro">Digital artist. Professional overthinker of color palettes. Commissions open.</p>
+        <div class="hero-actions">
+          <a class="button button-red" href="#work">EXPLORE THE WORK <span>↘</span></a>
+          <a class="text-link" href="#about">MEET THE ARTIST</a>
+        </div>
+        <div class="hero-index"><span>01</span> / VISUAL UNIVERSE</div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/image1.jpg" alt="Dramatic black spider illustration with colorful paint splashes">
+        <div class="art-stamp">ORIGINAL<br>ARTWORK<br><b>★001</b></div>
+        <span class="vertical-note">POWER IN EVERY LINE — EST. 2025</span>
+      </div>
+      <div class="hero-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <div class="ticker" aria-label="Artist specialties">
+      <div>Motion Craft <i>✳</i> POSTER DESIGN <i>✳</i> CHARACTER DESIGN <i>✳</i> DIGITAL EXPERIMENTS <i>✳</i> Motion Craft <i>✳</i> POSTER DESIGN <i>✳</i></div>
+    </div>
+
+    <section class="work section" id="work">
+      <div class="section-top">
+        <p class="eyebrow">01 / SELECTED PROJECTS</p>
+        <p class="section-note">A few pieces from the sketchbook<br>and beyond.</p>
+      </div>
+      <div class="section-heading">
+        <h2>THE <span>ART</span><br>ARCHIVE<span class="red">.</span></h2>
+        <p>Different worlds. One creative mind.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter artwork">
+        <button class="filter active" data-filter="all">ALL WORK</button>
+        <button class="filter" data-filter="character">CHARACTER</button>
+        <button class="filter" data-filter="digital">DIGITAL</button>
+        <button class="filter" data-filter="brand">BRAND</button>
+      </div>
+      <div class="art-grid">
+        <article class="art-card featured" data-category="digital">
+          <div class="art-image"><img src="assets/image1.jpg" alt="F-22 RAPTOR"><span class="art-number">ART / 001</span></div>
+          <div class="art-meta"><div><h3>F-22 RAPTOR</h3><p>Digital poster · Mixed media</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card" data-category="character">
+          <div class="art-image"><img src="assets/image4.jpg" alt="Anime"><span class="art-number">ART / 002</span></div>
+          <div class="art-meta"><div><h3>Anime </h3><p>Character Idea · Color experiment</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card" data-category="brand">
+          <div class="art-image"><img src="assets/image3.jpg" alt="GRISVA VERT "><span class="art-number">ART / 003</span></div>
+          <div class="art-meta"><div><h3>GRISVA VERT </h3><p>Digital poster · Typography</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card" data-category="character">
+          <div class="art-image"><img src="assets/image2.jpg" alt="Anime"><span class="art-number">ART / 004</span></div>
+          <div class="art-meta"><div><h3>Anime </h3><p>Character Idea · Color experiment</p></div><span>↗</span></div>
+        </article>
+        
+      </div>
+      <p class="gallery-tip">Selected Concepts and Sketches.</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-mark">M<span>.</span></div>
+      <div class="about-copy">
+        <p class="eyebrow">02 / BEHIND THE ART</p>
+        <h2>NOT JUST<br>DRAWING.<br><span>WORLD</span> BUILDING.</h2>
+        <p class="about-text">I'm Misbah, a digital artist who loves color, light and detail. I turn ideas into images with mood and story, shaping each one patiently from rough sketch to final touch.</p>
+        <a class="text-link" href="#contact">HAVE A PROJECT? <span>↗</span></a>
+      </div>
+      <div class="about-side">
+        <div class="skill"><span>01</span><b>CHARACTER DESIGN</b><i>✳</i></div>
+        <div class="skill"><span>02</span><b>Motion Craft</b><i>✳</i></div>
+        <div class="skill"><span>03</span><b>DIGITAL ART</b><i>✳</i></div>
+        <div class="skill"><span>04</span><b>POSTER DESIGN</b><i>✳</i></div>
+        <p class="side-note">BIG IDEAS. BOLD LINES.<br>NO ORDINARY CANVAS.</p>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">03 / YOUR TURN</p>
+      <h2>LET'S MAKE<br><span>SOMETHING</span><br>ICONIC<span class="red">.</span></h2>
+      <p>Have an idea, commission or collaboration in mind?</p>
+      <a class="button button-red" href="https://www.instagram.com/misbah_7art?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==">SEND A MESSAGE <span>↗</span></a>
+      <div class="social-links">
+        <a href="https://www.instagram.com/misbah_7art?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+        
+        <a href="https://artstation.com/" target="_blank" rel="noreferrer">Facebook ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">Misbah<span>.Art</span></a><p>© 2026 Misbah — MADE WITH CREATIVE ENERGY.</p><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
